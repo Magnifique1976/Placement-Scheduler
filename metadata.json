@@ -1,0 +1,6 @@
+{
+  "name": "Pickleball Doubles Scheduler",
+  "description": "A mathematically optimized pickleball individual match scheduler for 16-20 players with camera visibility tracking, partnership integrity checks, and custom court alignment configuration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
